@@ -1,0 +1,47 @@
+{
+  "defaults": {
+    "temperature": 0.9,
+    "max_tokens": 800,
+    "timeout_sec": 90,
+    "max_retries": 3,
+    "concurrency": 4
+  },
+  "models": [
+    {
+      "id": "gpt-4o",
+      "display_name": "GPT-4o",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "openai/gpt-4o",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "enabled": true
+    },
+    {
+      "id": "claude-3.7-sonnet",
+      "display_name": "Claude 3.7 Sonnet",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "anthropic/claude-3.7-sonnet",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "enabled": true
+    },
+    {
+      "id": "deepseek-v3",
+      "display_name": "DeepSeek-V3",
+      "provider": "deepseek",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "enabled": true
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "display_name": "Gemini 2.5 Pro",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "google/gemini-2.5-pro",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "enabled": true
+    }
+  ]
+}

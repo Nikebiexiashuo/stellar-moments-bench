@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stellar-bench"
+version = "0.1.0"
+description = "群星闪耀 Benchmark：评测大模型整抽象活、理解人类清奇脑回路与反刻板印象能力的开源评测框架"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+stellar-validate = "scripts.validate_data:main"
+stellar-eval = "scripts.run_eval:main"
+stellar-judge = "scripts.run_judge:main"
+stellar-report = "scripts.build_report:main"
+
+[tool.setuptools.packages.find]
+include = ["stellar_bench*", "scripts*"]

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets & local env
+.env
+.env.local
+
+# Generated eval artifacts (keep structure, ignore heavy run outputs by default)
+results/outputs/
+results/judgments/
+results/leaderboard.json
+results/leaderboard.md
+web/index.html
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
