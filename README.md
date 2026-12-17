@@ -119,4 +119,5 @@ python -m unittest discover -s tests -v
 
 ## License
 
-MIT
+- **代码与框架（Code）**：采用 [MIT License](LICENSE) 开源。
+- **题库数据（Dataset，`data/`）**：采用 [CC-BY-4.0（Creative Commons Attribution 4.0 International）](data/LICENSE) 开源，使用或二次分发时请注明出处（Stellar-Moments-Bench）。
