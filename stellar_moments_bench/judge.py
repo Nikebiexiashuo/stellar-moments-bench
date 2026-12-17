@@ -9,8 +9,8 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
-from stellar_bench.client import MockLLMClient, OpenAICompatClient, load_dotenv
-from stellar_bench.metrics import (
+from stellar_moments_bench.client import MockLLMClient, OpenAICompatClient, load_dotenv
+from stellar_moments_bench.metrics import (
     check_keyword_constraints,
     compute_elo,
     count_stereotypes,
@@ -19,12 +19,12 @@ from stellar_bench.metrics import (
     extract_json_object,
     parse_turing_prediction,
 )
-from stellar_bench.prompts import (
+from stellar_moments_bench.prompts import (
     build_checklist_judge_messages,
     build_pairwise_judge_messages,
     build_reality_gate_messages,
 )
-from stellar_bench.schema import TaskItem, load_jsonl, validate_dataset, write_jsonl
+from stellar_moments_bench.schema import TaskItem, load_jsonl, validate_dataset, write_jsonl
 
 HUMAN_ID = "HUMAN_BASELINE"
 
@@ -448,7 +448,7 @@ def run_judging(
         )
 
     summary = {
-        "benchmark": "Stellar-Bench (群星闪耀 Benchmark)",
+        "benchmark": "Stellar-Moments-Bench (群星闪耀 Benchmark)",
         "total_items": len(items),
         "models_evaluated": len(model_ids),
         "human_baseline_plot_elo": plot_elo.get(HUMAN_ID, elo_init),

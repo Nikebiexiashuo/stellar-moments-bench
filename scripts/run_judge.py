@@ -1,4 +1,4 @@
-"""Run Stellar-Bench hybrid judge and Elo scoring."""
+"""Run Stellar-Moments-Bench hybrid judge and Elo scoring."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from stellar_bench.judge import run_judging
+from stellar_moments_bench.judge import run_judging
 
 
 def main() -> None:

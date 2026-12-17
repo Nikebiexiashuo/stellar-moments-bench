@@ -9,9 +9,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 
-from stellar_bench.client import MockLLMClient, OpenAICompatClient, load_dotenv
-from stellar_bench.prompts import build_candidate_messages
-from stellar_bench.schema import (
+from stellar_moments_bench.client import MockLLMClient, OpenAICompatClient, load_dotenv
+from stellar_moments_bench.prompts import build_candidate_messages
+from stellar_moments_bench.schema import (
     ModelConfig,
     TaskItem,
     append_jsonl,

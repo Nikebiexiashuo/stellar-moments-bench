@@ -151,7 +151,7 @@ def build_html_dashboard(summary: dict[str, Any]) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stellar-Bench · 群星闪耀 Benchmark</title>
+  <title>Stellar-Moments-Bench · 群星闪耀 Benchmark</title>
   <style>
     :root {{ --bg:#0b1120; --card:#111827; --border:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }}
     * {{ box-sizing:border-box; }}
@@ -186,7 +186,7 @@ def build_html_dashboard(summary: dict[str, Any]) -> str:
 <body>
   <div class="wrap">
     <header>
-      <h1>Stellar-Bench · 群星闪耀 Benchmark</h1>
+      <h1>Stellar-Moments-Bench · 群星闪耀 Benchmark</h1>
       <p class="sub">测测大模型能整出多抽象的活 —— 与「真实人类群星闪耀时」同台竞技</p>
       <div class="stats">
         <span class="pill">评测题量：{summary['total_items']}</span>

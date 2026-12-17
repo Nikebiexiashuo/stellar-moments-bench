@@ -63,7 +63,7 @@ class OpenAICompatClient:
         headers = {
             "Content-Type": "application/json",
             "Authorization": f"Bearer {self.api_key}",
-            "User-Agent": "stellar-bench/0.1",
+            "User-Agent": "stellar-moments-bench/0.1",
         }
 
         last_err: Exception | None = None

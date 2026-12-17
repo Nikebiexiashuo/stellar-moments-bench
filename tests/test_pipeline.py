@@ -1,4 +1,4 @@
-"""Unit and end-to-end mock pipeline tests for Stellar-Bench."""
+"""Unit and end-to-end mock pipeline tests for Stellar-Moments-Bench."""
 
 from __future__ import annotations
 
@@ -7,8 +7,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from stellar_bench.judge import run_judging
-from stellar_bench.metrics import (
+from stellar_moments_bench.judge import run_judging
+from stellar_moments_bench.metrics import (
     check_keyword_constraints,
     compute_elo,
     count_stereotypes,
@@ -16,14 +16,14 @@ from stellar_bench.metrics import (
     detect_refusal,
     parse_turing_prediction,
 )
-from stellar_bench.report import generate_reports
-from stellar_bench.runner import run_evaluation
-from stellar_bench.schema import validate_dataset
+from stellar_moments_bench.report import generate_reports
+from stellar_moments_bench.runner import run_evaluation
+from stellar_moments_bench.schema import validate_dataset
 
 ROOT = Path(__file__).resolve().parent.parent
 
 
-class TestStellarBench(unittest.TestCase):
+class TestStellarMomentsBench(unittest.TestCase):
     def test_dataset_validation(self) -> None:
         items, errors = validate_dataset(ROOT / "data")
         self.assertEqual(errors, [], f"Dataset errors: {errors}")

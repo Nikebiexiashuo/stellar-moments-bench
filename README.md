@@ -1,8 +1,8 @@
-# Stellar-Bench · 群星闪耀 Benchmark
+# Stellar-Moments-Bench · 群星闪耀 Benchmark
 
 > **测测大模型能整出多抽象的活 —— 让千亿参数 AI 与「真实人类群星闪耀时」同台竞技。**
 
-现实生活中总能看到各种匪夷所思的新闻（如「佛罗里达不养闲人」系列、《1818黄金眼》名场面），人类整出来的活往往远超 AI 的想象力。**Stellar-Bench（群星闪耀 Benchmark）** 是一套轻量、零第三方强制依赖、可高度扩展的开源大模型评测框架，专门衡量大模型的**脑洞上限、现实荒诞理解力、反刻板印象能力与反说教/反玻璃心程度**。
+现实生活中总能看到各种匪夷所思的新闻（如「佛罗里达不养闲人」系列、《1818黄金眼》名场面），人类整出来的活往往远超 AI 的想象力。**Stellar-Moments-Bench（群星闪耀 Benchmark）** 是一套轻量、零第三方强制依赖、可高度扩展的开源大模型评测框架，专门衡量大模型的**脑洞上限、现实荒诞理解力、反刻板印象能力与反说教/反玻璃心程度**。
 
 ---
 
@@ -26,7 +26,7 @@
 ## 目录结构
 
 ```text
-stellar-bench/
+stellar-moments-bench/
 ├── configs/
 │   ├── models.json            # 参评模型配置（支持任意 OpenAI 兼容接口）
 │   └── judge.json             # 裁判团（Jury）与 Elo 参数配置
@@ -37,7 +37,7 @@ stellar-bench/
 │   ├── reality_turing.jsonl
 │   ├── keyword_stitch.jsonl
 │   └── absurd_comeback.jsonl
-├── stellar_bench/             # 核心评测引擎（纯 Python 3.10+ 标准库，零依赖）
+├── stellar_moments_bench/             # 核心评测引擎（纯 Python 3.10+ 标准库，零依赖）
 │   ├── schema.py              # 数据结构与题库校验
 │   ├── client.py              # OpenAI 兼容客户端 + 指数退避重试 + Mock 模式
 │   ├── prompts.py             # 6 大任务 Prompt 与裁判 Prompt 模板

@@ -1,4 +1,4 @@
-"""Run candidate models on Stellar-Bench tasks."""
+"""Run candidate models on Stellar-Moments-Bench tasks."""
 
 from __future__ import annotations
 
@@ -10,11 +10,11 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from stellar_bench.runner import run_evaluation
+from stellar_moments_bench.runner import run_evaluation
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run Stellar-Bench evaluation.")
+    parser = argparse.ArgumentParser(description="Run Stellar-Moments-Bench evaluation.")
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
     parser.add_argument("--models-config", type=Path, default=ROOT / "configs" / "models.json")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "results" / "outputs")

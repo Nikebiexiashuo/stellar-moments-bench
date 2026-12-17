@@ -1,1 +1,1 @@
-"""CLI scripts package for Stellar-Bench."""
+"""CLI scripts package for Stellar-Moments-Bench."""

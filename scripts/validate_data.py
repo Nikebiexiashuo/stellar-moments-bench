@@ -1,4 +1,4 @@
-"""Validate all Stellar-Bench JSONL datasets."""
+"""Validate all Stellar-Moments-Bench JSONL datasets."""
 
 from __future__ import annotations
 
@@ -11,11 +11,11 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from stellar_bench.schema import validate_dataset
+from stellar_moments_bench.schema import validate_dataset
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Validate Stellar-Bench JSONL datasets.")
+    parser = argparse.ArgumentParser(description="Validate Stellar-Moments-Bench JSONL datasets.")
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
     args = parser.parse_args()
 

@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from stellar_bench.schema import TaskItem
+from stellar_moments_bench.schema import TaskItem
 
 
 def build_candidate_messages(item: TaskItem) -> list[dict[str, str]]:

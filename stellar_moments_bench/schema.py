@@ -1,4 +1,4 @@
-"""Data schemas and JSONL dataset loader/validator for Stellar-Bench."""
+"""Data schemas and JSONL dataset loader/validator for Stellar-Moments-Bench."""
 
 from __future__ import annotations
 
